@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live Notes: private interview and meeting notes</title>
+<meta name="description" content="Live Notes transcribes interviews and meetings on your phone or laptop, labels who said what, and sorts it into notes. Audio never leaves the device.">
+<meta name="theme-color" content="#0f1316">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1316;--card:#1a2025;--line:#2b333a;--ink:#eef1f3;--mute:#9aa6af;--acc:#ff5a4e;--a:#5ab4ff;--b:#ff9f5a;--hi:#f5c451}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:56px 0 40px;background:radial-gradient(1200px 500px at 85% -10%,rgba(255,90,78,.22),transparent 60%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.tag{display:inline-block;font-size:14px;color:var(--mute);border:1px solid var(--line);border-radius:99px;padding:4px 12px;margin-bottom:18px}
+h1{font-size:clamp(38px,6vw,60px);font-weight:800;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{font-size:19px;color:#cfd6db;margin:18px 0 28px;max-width:34em}
+.dl{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:54px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;font-size:17px}
+.btn.main{background:var(--acc);color:#fff}
+.btn.alt{border:1.5px solid var(--line);background:var(--card)}
+.btn:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
+.btn small{font-weight:400;opacity:.8}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+.phone{justify-self:center;width:min(330px,100%);aspect-ratio:9/18.5;border-radius:44px;background:#05080a;border:10px solid #232a30;box-shadow:0 40px 80px rgba(0,0,0,.5);overflow:hidden;display:flex;flex-direction:column}
+.ph-top{padding:18px 16px 8px;border-bottom:1px solid var(--line)}
+.ph-top b{display:block;font-size:15px}
+.ph-st{font-size:12px;color:var(--mute);display:flex;align-items:center;gap:6px;margin-top:4px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--acc);animation:p 1.2s infinite}
+@keyframes p{50%{opacity:.3}}
+.ph-body{flex:1;padding:6px 14px;overflow:hidden;font-size:13px}
+.ln{padding:8px 0;border-bottom:1px solid #1d2429}
+.ln i{font-style:normal;font-size:11px;color:var(--mute);margin-right:6px}
+.chip{font-size:11px;font-weight:600;border-radius:8px;padding:1px 7px}
+.ca{color:var(--a);background:rgba(90,180,255,.15)}
+.cb{color:var(--b);background:rgba(255,159,90,.15)}
+.ln.mk{border-left:3px solid var(--hi);padding-left:8px;background:rgba(245,196,81,.08)}
+.ln p{margin:3px 0 0}
+.ghost{color:var(--mute)}
+.ph-bar{display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:8px;padding:10px 12px 16px;border-top:1px solid var(--line)}
+.ph-bar span{border:1.5px solid var(--line);border-radius:20px;text-align:center;font-size:12px;font-weight:600;padding:9px 0}
+.ph-bar span.r{border-color:var(--acc);color:var(--acc)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(290px,100%)}}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tag">Early test version 0.2 · Android and Windows</span>
+      <h1>Interview notes that <em>write themselves</em>.</h1>
+      <p class="lead">Live Notes transcribes interviews and meetings as people talk, labels who said what, and sorts it into quotes, facts to check, people and follow-ups. Everything runs on your device. No account, no cloud, works offline.</p>
+      <div class="dl">
+        <a class="btn main" href="LiveNotes-android.apk" download>Download for Android <small>APK · 50 MB</small></a>
+        <a class="btn alt" href="LiveNotes-windows.zip" download>Download for Windows <small>ZIP · 21 MB</small></a>
+      </div>
+      <p class="note">iPhone version coming soon. Android needs a 64-bit phone (most from 2017 on).</p>
+    </div>
+    <div class="phone" aria-label="Live Notes showing a labelled interview transcript" role="img">
+      <div class="ph-top"><b>River pollution interview</b><div class="ph-st"><span class="dot"></span>14:32 · Listening</div></div>
+      <div class="ph-body">
+        <div class="ln"><i>00:00</i><span class="chip ca">Gigi</span><p>Can you tell me how the project started?</p></div>
+        <div class="ln"><i>00:05</i><span class="chip cb">Maria</span><p>We started in March 2024 with three volunteers in Santarém.</p></div>
+        <div class="ln mk"><i>00:15</i><span class="chip cb">Maria</span><p>About 3,000 people were displaced. The council never listened to us.</p></div>
+        <div class="ln"><i>00:24</i><span class="chip ca">Gigi</span><p>Can I quote you on that?</p></div>
+        <div class="ln ghost"><p>Yes, you can quote me, and I'll send…</p></div>
+      </div>
+      <div class="ph-bar"><span>Mark</span><span class="r">Pause</span><span>Speakers</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+section{padding:48px 0}
+section h2{font-size:clamp(28px,4vw,38px);font-weight:700;margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{margin:0;color:#c7ced3;font-size:16px}
+@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section>
+  <div class="wrap">
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><h3>Live transcript</h3><p>Every sentence appears with its time while people talk, in English, Portuguese, Spanish, French and more.</p></div>
+      <div class="card"><h3>Who said what</h3><p>After recording, it labels each speaker on the device. Rename them to real names with a tap.</p></div>
+      <div class="card"><h3>Notes, sorted</h3><p>Interview, Meeting and General templates fill in quotes, claims to check, names, dates and follow-ups. Edit anything.</p></div>
+      <div class="card"><h3>Online calls on Windows</h3><p>Records both sides of Zoom, Meet, Teams or WhatsApp calls and labels You and Them as it goes.</p></div>
+      <div class="card"><h3>Import recordings</h3><p>Got a phone call recording, voice memo or Zoom file? Import it and get the same transcript and notes.</p></div>
+      <div class="card"><h3>Private by design</h3><p>Audio never leaves your device. The speech models download once, then it works with no internet at all.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.steps ol{margin:10px 0 0;padding-left:22px;color:#c7ced3}
+.steps li{margin:6px 0}
+kbd{font:600 14px Inter,sans-serif;background:#0b0f12;border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+@media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section style="background:#0b0f12;border-block:1px solid var(--line)">
+  <div class="wrap">
+    <h2>Install in a minute</h2>
+    <div class="steps">
+      <div class="card">
+        <h3>Android</h3>
+        <ol>
+          <li>Tap <b>Download for Android</b> on your phone and open the file.</li>
+          <li>If Android asks, allow your browser to <b>install unknown apps</b>, then tap <b>Install</b>.</li>
+          <li>Open Live Notes and download the speech models on Wi-Fi (about 200 MB, once).</li>
+          <li>Allow the microphone and notifications so it keeps recording with the screen off.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Windows</h3>
+        <ol>
+          <li>Download the ZIP, right-click it and choose <b>Extract All</b>.</li>
+          <li>Open the folder and run <b>live_notes.exe</b>.</li>
+          <li>If Windows shows "Windows protected your PC", click <b>More info</b>, then <b>Run anyway</b>. The test version isn't signed yet.</li>
+          <li>Pick <b>Online call</b> when you start a session to record both sides of a call. Headphones work best.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:18px;min-height:32px}
+.faq p{color:#c7ced3;margin:10px 0 0;max-width:46em}
+footer{padding:32px 0 48px;color:var(--mute);font-size:14px}
+</style>
+<section class="faq">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <details><summary>Can it transcribe phone calls?</summary><p>No app can listen to a phone call on the same phone. Record the call with your phone's own call recorder, then use <b>Import a recording</b> in Live Notes. For online calls, use the Windows app in Online call mode.</p></details>
+    <details><summary>Where does my audio go?</summary><p>Nowhere. Recording, transcription and speaker labels all happen on your device. The only time it uses the internet is the one-time model download.</p></details>
+    <details><summary>Is it free?</summary><p>Yes, while it's in testing.</p></details>
+    <details><summary>Should I tell people I'm recording?</summary><p>Yes. Always ask before you record or transcribe someone. The interview checklist has a reminder.</p></details>
+  </div>
+</section>
+
+<footer><div class="wrap">Live Notes 0.2 test version · made by <a href="https://jaygoneelz.github.io">Jay Neelanarayanan</a></div></footer>
+</body>
+</html>
