@@ -58,12 +58,12 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 </style>
 <header class="hero" id="top">
   <div class="wrap">
-    <p class="mono" data-reveal>Test version 0.2 · Android and Windows</p>
+    <p class="mono" data-reveal>Test version 0.3 · Android and Windows</p>
     <h1 data-reveal style="--i:1">Record the interview. Walk out with your <em class="s">notes</em>.</h1>
     <p class="lead" data-reveal style="--i:2">You get every sentence as it's said, who said it, and the quotes, figures and follow-ups pulled into one place. It all happens on your phone or laptop, and the audio stays there.</p>
     <div class="dl" data-reveal style="--i:3">
-      <a class="pill main" href="LiveNotes-android.apk" download>Download for Android <small>APK · 50 MB</small></a>
-      <a class="pill ghost" href="LiveNotes-windows.zip" download>Download for Windows <small>ZIP · 21 MB</small></a>
+      <a class="pill main" href="LiveNotes-android.apk" download>Download for Android <small>APK · 77 MB</small></a>
+      <a class="pill ghost" href="LiveNotes-windows.zip" download>Download for Windows <small>ZIP · 40 MB</small></a>
     </div>
     <div class="meta mono" data-reveal style="--i:4"><span>No account</span><span>Works offline</span><span>Free while in testing</span></div>
     <div class="cue mono" aria-hidden="true"><span></span>Scroll to watch an interview</div>
@@ -173,6 +173,9 @@ section.band{padding:120px 0}
       <div class="f" data-reveal><span class="mono">Windows</span><h3>Both sides of online calls</h3><p>Pick Online call and it records Zoom, Meet, Teams or WhatsApp with your mic, labelling You and Them as you talk.</p></div>
       <div class="f" data-reveal style="--i:1"><span class="mono">Import</span><h3>Recordings you already have</h3><p>Open a phone call recording, voice memo or Zoom file and get the same transcript and notes from it.</p></div>
       <div class="f" data-reveal style="--i:2"><span class="mono">Export</span><h3>Markdown, with the audio</h3><p>Share the notes, checklist and labelled transcript to email, Drive or Notes. Add the recording if you want it.</p></div>
+      <div class="f" data-reveal><span class="mono">AI summary</span><h3>A summary and next steps</h3><p>Turn it on in Settings and a small model on your phone writes the summary, key points and who promised what. Check names and numbers against the transcript.</p></div>
+      <div class="f" data-reveal style="--i:1"><span class="mono">Play back</span><h3>Tap a line, hear it</h3><p>Not sure of a quote? Tap the line and the app plays that moment of the recording.</p></div>
+      <div class="f" data-reveal style="--i:2"><span class="mono">Edit</span><h3>Fix the transcript by hand</h3><p>Press and hold any line to correct it, mark it or delete it. Your notes update to match.</p></div>
     </div>
   </div>
 </section>
@@ -189,7 +192,7 @@ section.band{padding:120px 0}
   <div class="wrap">
     <div data-reveal><p class="mono">Audio sent to any server</p><div class="big">0<em>.</em></div></div>
     <div data-reveal style="--i:1">
-      <p>Speech-to-text, speaker labels and note sorting all run on your device, using open models from Whisper and pyannote. The app goes online once, to download about 200 MB of models. After that you can record in airplane mode.</p>
+      <p>Speech-to-text, speaker labels, note sorting and the AI summary all run on your device, using open models from Whisper, pyannote and Qwen. The app goes online once, to download about 200 MB of models, or 1.3 GB with the AI summary. After that you can record in airplane mode.</p>
       <p>We never see your recordings, transcripts or notes, and neither does anyone else.</p>
     </div>
   </div>
@@ -215,7 +218,7 @@ section.band{padding:120px 0}
           <li>On Wi-Fi, open Live Notes and download the speech models.</li>
           <li>Allow the microphone and notifications so recording carries on with the screen off.</li>
         </ol>
-        <a class="pill main" href="LiveNotes-android.apk" download>Download for Android <small>50 MB</small></a>
+        <a class="pill main" href="LiveNotes-android.apk" download>Download for Android <small>77 MB</small></a>
       </div>
       <div class="f" data-reveal style="--i:1">
         <span class="mono">Windows 10 or 11 · 64-bit</span><h3>Windows laptop</h3>
@@ -225,7 +228,7 @@ section.band{padding:120px 0}
           <li>If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>. The test version isn't signed yet.</li>
           <li>For a call, choose <b>Online call</b> when you start. Wear headphones.</li>
         </ol>
-        <a class="pill ghost" href="LiveNotes-windows.zip" download>Download for Windows <small>21 MB</small></a>
+        <a class="pill ghost" href="LiveNotes-windows.zip" download>Download for Windows <small>40 MB</small></a>
       </div>
     </div>
     <p class="mono" style="margin-top:28px" data-reveal>iPhone version in progress</p>
@@ -260,7 +263,7 @@ section.band{padding:120px 0}
 .wm span{display:inline-block;white-space:nowrap;font-weight:800;line-height:.78;letter-spacing:-0.055em;color:#141a1f;font-size:18vw}
 </style>
 <footer class="end">
-  <div class="wrap mono"><span>Live Notes 0.2 test version</span><a href="https://jaygoneelz.github.io">Made by Jay Neelanarayanan</a></div>
+  <div class="wrap mono"><span>Live Notes 0.3 test version</span><a href="https://jaygoneelz.github.io">Made by Jay Neelanarayanan</a></div>
   <div class="wm" aria-hidden="true"><span id="wm">Live Notes</span></div>
 </footer>
 
