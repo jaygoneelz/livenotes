@@ -8,11 +8,29 @@
 <meta name="description" content="Record an interview and leave with the transcript, who said what, and sorted notes. Live Notes runs on your phone or laptop and keeps the audio there.">
 <meta name="theme-color" content="#07090c">
 <link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.11/dist/lenis.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Live Notes: interview notes on your phone">
+<meta property="og:description" content="Record an interview and leave with the transcript, who said what, and sorted notes. Runs on your phone; the audio stays there.">
+<meta property="og:url" content="https://jaygoneelz.github.io/livenotes/">
+<meta property="og:image" content="https://jaygoneelz.github.io/livenotes/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jaygoneelz.github.io/livenotes/">
+<link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Live Notes","applicationCategory":"ProductivityApplication","operatingSystem":"Android, Windows","description":"Records interviews, meetings and calls and turns them into a transcript, speaker labels, sorted notes, an optional AI summary and translations, all on the device.","url":"https://jaygoneelz.github.io/livenotes/","image":"https://jaygoneelz.github.io/livenotes/og.png","author":{"@type":"Person","name":"Jay Neelanarayanan","url":"https://jaygoneelz.github.io"},"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}
+</script>
+<link rel="stylesheet" href="assets/vendor/lenis.css">
 <style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:600;font-display:swap;src:url(assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/inter-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:800;font-display:swap;src:url(assets/fonts/inter-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'Instrument Serif';font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/instrument-serif-latin-400-italic.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/jetbrains-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
 html,body{background:#07090c;color:#eceff1;margin:0}
 :root{--ink:#07090c;--panel:#11161b;--panel2:#161c22;--line:#232b32;--text:#eceff1;--mute:#8e9aa3;--acc:#ff5a4e;
   --ease:cubic-bezier(0.16,1,0.3,1);--mono:"JetBrains Mono",ui-monospace,monospace;--serif:"Instrument Serif",Georgia,serif}
@@ -59,7 +77,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 </style>
 <header class="hero" id="top">
   <div class="wrap">
-    <p class="mono" data-reveal>Test version 0.7 · Android and Windows</p>
+    <p class="mono" data-reveal>Test version 0.8 · Android and Windows</p>
     <h1 data-reveal style="--i:1">Record the interview. Walk out with your <em class="s">notes</em>.</h1>
     <p class="lead" data-reveal style="--i:2">You get every sentence as it's said, who said it, and the quotes, figures and follow-ups pulled into one place. It all happens on your phone or laptop, and the audio stays there.</p>
     <div class="dl" data-reveal style="--i:3">
@@ -264,11 +282,11 @@ section.band{padding:120px 0}
 .wm span{display:inline-block;white-space:nowrap;font-weight:800;line-height:.78;letter-spacing:-0.055em;color:#141a1f;font-size:18vw}
 </style>
 <footer class="end">
-  <div class="wrap mono"><span>Live Notes 0.7 test version</span><a href="privacy.html">Privacy</a><a href="https://jaygoneelz.github.io">Made by Jay Neelanarayanan</a></div>
+  <div class="wrap mono"><span>Live Notes 0.8 test version</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://jaygoneelz.github.io">Made by Jay Neelanarayanan</a></div>
   <div class="wm" aria-hidden="true"><span id="wm">Live Notes</span></div>
 </footer>
 
-<script src="https://unpkg.com/lenis@1.3.11/dist/lenis.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
 <script>
 {
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
