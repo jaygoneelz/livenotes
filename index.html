@@ -41,11 +41,11 @@ a{color:inherit}
 h1,h2,h3{margin:0;font-weight:700;letter-spacing:-0.03em}
 em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-0.01em}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.mono{font-family:var(--mono);font-size:12px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mute)}
+.mono{font-family:var(--mono);font-size:13px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--mute)}
 .pill{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s var(--ease),background .2s var(--ease)}
 .pill.main{background:var(--acc);color:#fff}
 .pill.ghost{border:1px solid var(--line);background:var(--panel)}
-.pill small{font:500 12px var(--mono);letter-spacing:.06em;opacity:.75}
+.pill small{font:500 13px var(--mono);letter-spacing:.06em;opacity:.8}
 @media (hover:hover){.pill:hover{transform:translateY(-2px)}}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .js [data-reveal]{opacity:0;transform:translate3d(0,24px,0);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--i,0)*70ms)}
@@ -56,7 +56,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 <body>
 
 <style>
-.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:linear-gradient(#07090cee,#07090c00)}
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:linear-gradient(#07090cee 0%,#07090cd9 22%,#07090ca6 45%,#07090c5c 68%,#07090c1f 86%,#07090c00 100%)}
 .brand{font-weight:800;letter-spacing:-0.03em;text-decoration:none;display:flex;align-items:center;gap:8px}
 .brand i{width:9px;height:9px;border-radius:50%;background:var(--acc)}
 .nav .pill{min-height:40px;padding:0 18px;font-size:15px}
@@ -73,11 +73,11 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .dl{display:flex;flex-wrap:wrap;gap:12px}
 .hero .meta{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 22px}
 .cue{margin-top:56px;display:flex;align-items:center;gap:12px}
-.cue span{display:block;width:1px;height:40px;background:linear-gradient(var(--acc),transparent)}
+.cue span{display:block;width:1px;height:40px;background:linear-gradient(var(--acc) 0%,#ff5a4ea6 30%,#ff5a4e4d 62%,#ff5a4e14 86%,#ff5a4e00 100%)}
 </style>
 <header class="hero" id="top">
   <div class="wrap">
-    <p class="mono" data-reveal>Test version 0.8 · Android and Windows</p>
+    <p class="mono" data-reveal>Test version 0.9 · Android and Windows</p>
     <h1 data-reveal style="--i:1">Record the interview. Walk out with your <em class="s">notes</em>.</h1>
     <p class="lead" data-reveal style="--i:2">You get every sentence as it's said, who said it, and the quotes, figures and follow-ups pulled into one place. It all happens on your phone or laptop, and the audio stays there.</p>
     <div class="dl" data-reveal style="--i:3">
@@ -94,8 +94,8 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;max-width:1200px;margin:0 auto;padding:72px 24px 24px}
 .cap{position:relative}
 .steps{display:grid}
-.cap .step{grid-area:1/1;opacity:0;transform:translate3d(0,16px,0);transition:opacity .5s var(--ease),transform .5s var(--ease)}
-.cap .step.on{opacity:1;transform:none}
+.cap .step{grid-area:1/1;opacity:0;transform:translate3d(0,16px,0);transition:opacity .22s ease-in,transform .22s ease-in}
+.cap .step.on{opacity:1;transform:none;transition:opacity .5s var(--ease) .2s,transform .5s var(--ease) .2s}
 .cap h2{font-size:clamp(34px,4.6vw,64px);line-height:1;letter-spacing:-0.04em;margin:14px 0 18px}
 .cap p{color:#b9c2c8;max-width:26em;margin:0}
 .bar{margin-top:32px;height:2px;background:var(--line);max-width:26em}
@@ -115,7 +115,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .chip.a{background:#232b32;color:#dfe5e9}
 .chip.b{background:rgba(255,90,78,.16);color:#ff8a80}
 .ln p{margin:.25em 0 0;line-height:1.4}
-.ln.mk{border-left:2px solid transparent;padding-left:.6em;margin-left:-.6em}
+.ln.mk{border-left:3px solid transparent;padding-left:.6em;margin-left:calc(-.6em - 3px);border-radius:0 8px 8px 0;transition:background .3s,border-color .3s}
 .notes{opacity:0}
 .no-js-hide{display:none}
 .js .no-js-hide{display:block}
@@ -124,8 +124,8 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .ni{line-height:1.4;padding:.2em 0}
 .js .ni{opacity:0}
 .ni s{text-decoration:none;font:500 .8em var(--mono);color:var(--mute)}
-.ctl{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:.6em;padding:.8em 1em 1.4em;border-top:1px solid var(--line)}
-.ctl span{border:1px solid var(--line);border-radius:999px;text-align:center;font-weight:600;font-size:.9em;padding:.65em 0}
+.ctl{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:auto minmax(max-content,1fr) auto;gap:.45em;padding:.8em .8em 1.4em;border-top:1px solid var(--line)}
+.ctl span{border:1px solid var(--line);border-radius:999px;text-align:center;font-weight:600;font-size:.86em;padding:.65em .75em;white-space:nowrap}
 .ctl .r{border-color:var(--acc);color:var(--acc)}
 .read{position:absolute;left:24px;bottom:22px;display:flex;gap:20px}
 @media (max-width:860px){
@@ -282,7 +282,7 @@ section.band{padding:120px 0}
 .wm span{display:inline-block;white-space:nowrap;font-weight:800;line-height:.78;letter-spacing:-0.055em;color:#141a1f;font-size:18vw}
 </style>
 <footer class="end">
-  <div class="wrap mono"><span>Live Notes 0.8 test version</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://jaygoneelz.github.io">Made by Jay Neelanarayanan</a></div>
+  <div class="wrap mono"><span>Live Notes 0.9 test version</span><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://jaygoneelz.github.io">Made by Jay Neelanarayanan</a></div>
   <div class="wm" aria-hidden="true"><span id="wm">Live Notes</span></div>
 </footer>
 
@@ -350,7 +350,9 @@ section.band{padding:120px 0}
 
     fade(lines, ...B.lines, p);
     fade(chips, ...B.chips, p);
-    marked.style.borderLeftColor = p > B.chips[1] ? 'var(--acc)' : 'transparent';
+    const mk = p > B.chips[1];
+    marked.style.borderLeftColor = mk ? 'var(--acc)' : 'transparent';
+    marked.style.background = mk ? '#ff5a4e1f' : 'transparent';
     const [f0, f1] = B.flip, mid = (f0 + f1) / 2;
     const fo = ease(range(p, f0, mid)), fi = ease(range(p, mid, f1));
     tr.style.opacity = 1 - fo;
