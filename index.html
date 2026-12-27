@@ -56,7 +56,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 <body>
 
 <style>
-.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:linear-gradient(#07090cee 0%,#07090cd9 22%,#07090ca6 45%,#07090c5c 68%,#07090c1f 86%,#07090c00 100%)}
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;background:linear-gradient(#07090c 0%,#07090c 62%,#07090cb3 76%,#07090c4d 89%,#07090c00 100%)}
 .brand{font-weight:800;letter-spacing:-0.03em;text-decoration:none;display:flex;align-items:center;gap:8px}
 .brand i{width:9px;height:9px;border-radius:50%;background:var(--acc)}
 .nav .pill{min-height:40px;padding:0 18px;font-size:15px}
@@ -102,8 +102,8 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .bar i{display:block;height:100%;width:0;background:var(--acc)}
 .phone{justify-self:center;height:min(76svh,700px);aspect-ratio:9/18.6;border-radius:46px;background:#020304;border:9px solid #1f262c;box-shadow:0 50px 100px -30px #000,inset 0 0 0 1px #2c353c;position:relative;overflow:hidden;font-size:clamp(11px,1.6svh,14px)}
 .scr{position:absolute;inset:0;display:flex;flex-direction:column}
-.top{padding:2.4em 1.3em .9em;border-bottom:1px solid var(--line)}
-.top b{display:block;font-size:1.15em;letter-spacing:-0.02em}
+.top{position:relative;z-index:2;height:6.2em;box-sizing:border-box;padding:2.4em 1.3em 0;border-bottom:1px solid var(--line);background:#020304;overflow:hidden}
+.top b{display:block;font-size:1.15em;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stat{display:flex;align-items:center;gap:.5em;margin-top:.35em;font:500 .85em var(--mono);color:var(--mute);font-variant-numeric:tabular-nums}
 .stat i{width:.6em;height:.6em;border-radius:50%;background:var(--acc)}
 .view{position:absolute;inset:6.2em 0 4.6em;padding:.3em 1.1em;overflow:hidden}
@@ -124,8 +124,9 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 .ni{line-height:1.4;padding:.2em 0}
 .js .ni{opacity:0}
 .ni s{text-decoration:none;font:500 .8em var(--mono);color:var(--mute)}
-.ctl{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:auto minmax(max-content,1fr) auto;gap:.45em;padding:.8em .8em 1.4em;border-top:1px solid var(--line)}
-.ctl span{border:1px solid var(--line);border-radius:999px;text-align:center;font-weight:600;font-size:.86em;padding:.65em .75em;white-space:nowrap}
+.ctl{position:absolute;inset:auto 0 0;display:flex;justify-content:center;gap:.45em;padding:.8em .7em 1.4em;border-top:1px solid var(--line);background:#020304;z-index:2}
+.ctl span{flex:0 1 auto;min-width:0;border:1px solid var(--line);border-radius:999px;text-align:center;font-weight:600;font-size:.84em;padding:.65em .8em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ctl .r{min-width:6.2em}
 .ctl .r{border-color:var(--acc);color:var(--acc)}
 .read{position:absolute;left:24px;bottom:22px;display:flex;gap:20px}
 @media (max-width:860px){
@@ -150,7 +151,7 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
     </div>
     <div class="phone" role="img" aria-label="Phone showing an interview transcript with speakers labelled Ana and Maria, then sorted notes">
       <div class="scr">
-        <div class="top"><b>River interview, Santarém</b><div class="stat"><i id="dot"></i><span id="stat">REC 00:00</span></div></div>
+        <div class="top"><b>River interview</b><div class="stat"><i id="dot"></i><span id="stat">REC 00:00</span></div></div>
         <div class="view" id="tr"><div id="trin">
           <div class="ln"><span class="t">00:04</span><span class="chip a">Ana</span><p>Thanks for making time. How did the project start?</p></div>
           <div class="ln"><span class="t">00:11</span><span class="chip b">Maria</span><p>Three of us, in Santarém, in March 2024. The river had turned brown from the mine upstream.</p></div>
