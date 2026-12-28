@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Live Notes: interview notes on your phone</title>
-<meta name="description" content="Record an interview and leave with the transcript, who said what, and sorted notes. Live Notes runs on your phone or laptop and keeps the audio there.">
+<meta name="description" content="Record an interview and leave with the transcript, who said what, and sorted notes. Live Notes runs on your phone and keeps the audio there.">
 <meta name="theme-color" content="#07090c">
 <link rel="icon" href="icon.png">
 <meta property="og:type" content="website">
@@ -19,7 +19,7 @@
 <link rel="canonical" href="https://jayneel.dev/livenotes/">
 <link rel="apple-touch-icon" href="icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Live Notes","applicationCategory":"ProductivityApplication","operatingSystem":"Android, Windows","description":"Records interviews, meetings and calls and turns them into a transcript, speaker labels, sorted notes, an optional AI summary and translations, all on the device.","url":"https://jayneel.dev/livenotes/","image":"https://jayneel.dev/livenotes/og.png","author":{"@type":"Person","name":"Jay Neelanarayanan","url":"https://jayneel.dev"},"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Live Notes","applicationCategory":"ProductivityApplication","operatingSystem":"Android","description":"Records interviews, meetings and calls and turns them into a transcript, speaker labels, sorted notes, an optional AI summary and translations, all on the device.","url":"https://jayneel.dev/livenotes/","image":"https://jayneel.dev/livenotes/og.png","author":{"@type":"Person","name":"Jay Neelanarayanan","url":"https://jayneel.dev"},"offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}}
 </script>
 <link rel="stylesheet" href="assets/vendor/lenis.css">
 <style>
@@ -77,12 +77,11 @@ em.s{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-
 </style>
 <header class="hero" id="top">
   <div class="wrap">
-    <p class="mono" data-reveal>Test version 0.12 · Android and Windows</p>
+    <p class="mono" data-reveal>Test version 0.12 · Android</p>
     <h1 data-reveal style="--i:1">Record the interview. Walk out with your <em class="s">notes</em>.</h1>
-    <p class="lead" data-reveal style="--i:2">You get every sentence as it's said, who said it, and the quotes, figures and follow-ups pulled into one place. It all happens on your phone or laptop, and the audio stays there.</p>
+    <p class="lead" data-reveal style="--i:2">You get every sentence as it's said, who said it, and the quotes, figures and follow-ups pulled into one place. It all happens on your phone, and the audio stays there.</p>
     <div class="dl" data-reveal style="--i:3">
       <a class="pill main" href="LiveNotes-android.apk" download>Download for Android <small>APK · 82 MB</small></a>
-      <a class="pill ghost" href="LiveNotes-windows.zip" download>Download for Windows <small>ZIP · 34 MB</small></a>
     </div>
     <div class="meta mono" data-reveal style="--i:4"><span>No account</span><span>Works offline</span><span>Free while in testing</span></div>
     <div class="cue mono" aria-hidden="true"><span></span>Scroll to watch an interview</div>
@@ -190,7 +189,7 @@ section.band{padding:120px 0}
       <div class="f" data-reveal><span class="mono">Templates</span><h3>Interview, Meeting, General</h3><p>The interview template pulls quotes and claims to check. The meeting one pulls decisions and actions. All three keep your edits.</p></div>
       <div class="f" data-reveal style="--i:1"><span class="mono">Languages</span><h3>39 languages, or in English</h3><p>Tick the ones you use and pick one as you start. Turn on Transcript in English and a Tamil or Hindi call comes out as English text. For accents and non-English speech, download the Best model. The app itself speaks English, Portuguese, Spanish and Tamil.</p></div>
       <div class="f" data-reveal style="--i:2"><span class="mono">Mark</span><h3>Pin the last 30 seconds</h3><p>Tap Mark when someone says something worth keeping, and it goes to the top of your notes.</p></div>
-      <div class="f" data-reveal><span class="mono">Windows</span><h3>Both sides of online calls</h3><p>Pick Online call and it records Zoom, Meet, Teams or WhatsApp with your mic, labelling You and Them as you talk.</p></div>
+      <div class="f" data-reveal><span class="mono">Ask</span><h3>Ask your transcript</h3><p>Ask "what did she say about the budget?" and get the answer with the lines it came from. Anything it can't back up from the transcript, it won't say.</p></div>
       <div class="f" data-reveal style="--i:1"><span class="mono">Import</span><h3>Recordings you already have</h3><p>Open a phone call recording, voice memo or Zoom file and get the same transcript and notes from it.</p></div>
       <div class="f" data-reveal style="--i:2"><span class="mono">Export</span><h3>Markdown, with the audio</h3><p>Share the notes, checklist and labelled transcript to email, Drive or Notes. Add the recording if you want it.</p></div>
       <div class="f" data-reveal><span class="mono">AI summary</span><h3>A summary and next steps</h3><p>Turn it on in Settings and a small model on your phone writes the summary, key points and who promised what. Check names and numbers against the transcript.</p></div>
@@ -219,11 +218,10 @@ section.band{padding:120px 0}
 </section>
 
 <style>
-.inst{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:56px}
+.inst{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:56px;max-width:640px}
 .inst .f ol{margin:16px 0 24px;padding-left:20px;color:#c0c8ce}
 .inst .f li{margin:8px 0}
 .inst .f b{color:var(--text)}
-@media (max-width:860px){.inst{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="download">
   <div class="wrap">
@@ -239,16 +237,6 @@ section.band{padding:120px 0}
           <li>Allow the microphone and notifications so recording carries on with the screen off.</li>
         </ol>
         <a class="pill main" href="LiveNotes-android.apk" download>Download for Android <small>82 MB</small></a>
-      </div>
-      <div class="f" data-reveal style="--i:1">
-        <span class="mono">Windows 10 or 11 · 64-bit</span><h3>Windows laptop</h3>
-        <ol>
-          <li>Download the ZIP, right-click it and choose <b>Extract All</b>.</li>
-          <li>Open the folder and run <b>live_notes.exe</b>.</li>
-          <li>If Windows says it protected your PC, click <b>More info</b>, then <b>Run anyway</b>. The test version isn't signed yet.</li>
-          <li>For a call, choose <b>Online call</b> when you start. Wear headphones.</li>
-        </ol>
-        <a class="pill ghost" href="LiveNotes-windows.zip" download>Download for Windows <small>34 MB</small></a>
       </div>
     </div>
     <p class="mono" style="margin-top:28px" data-reveal>iPhone version in progress</p>
@@ -268,7 +256,7 @@ section.band{padding:120px 0}
   <div class="wrap">
     <h2 data-reveal>Questions</h2>
     <div class="faq" style="margin-top:32px">
-      <details data-reveal><summary>Can it transcribe a phone call?</summary><p>Not on the same phone. Android and iPhone give the microphone to the call and block every other app. Record the call with your phone's own recorder, then open the file in Live Notes with Import. For Zoom or WhatsApp calls, use the Windows app in Online call mode.</p></details>
+      <details data-reveal><summary>Can it transcribe a phone call?</summary><p>Not on the same phone. Android and iPhone give the microphone to the call and block every other app. Record the call with your phone's own recorder, then open the file in Live Notes with Import.</p></details>
       <details data-reveal><summary>How accurate is it?</summary><p>Accurate mode uses Whisper base, which handles clear speech well in English and Portuguese. Best mode uses Whisper small, a 375 MB download that copes much better with accents and with languages like Tamil and Hindi, but runs slower. Noise, crosstalk and strong accents cost accuracy, so check quotes against the recording before you publish them.</p></details>
       <details data-reveal><summary>Does it drain the battery?</summary><p>An hour of live transcription warms the phone and uses a fair share of the battery. Plug in for long interviews.</p></details>
       <details data-reveal><summary>Do I need to tell people I'm recording?</summary><p>Yes. Ask first, every time. The interview checklist in the app starts with consent.</p></details>
